@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias del Barrio | Chismes</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #111;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background: #e50914;
+      padding: 12px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 25px;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 20px;
+      border-left: 6px solid #e50914;
+      padding-left: 12px;
+      font-weight: bold;
+    }
+
+    .news-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+      margin-bottom: 25px;
+    }
+
+    .news-image {
+      width: 100%;
+      height: 220px;
+      background: linear-gradient(to right, #ff0000, #ffcc00);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      font-weight: bold;
+      color: white;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .news-content {
+      padding: 20px;
+    }
+
+    .news-title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .news-date {
+      font-size: 14px;
+      color: gray;
+      margin-bottom: 15px;
+    }
+
+    .news-text {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    
+    .more-text {
+      display: none;
+      margin-top: 12px;
+      font-size: 18px;
+      line-height: 1.5;
+      color: #222;
+      background: #f8f8f8;
+      padding: 12px;
+      border-radius: 8px;
+    }
+
+    button {
+      margin-top: 15px;
+      background: #e50914;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #b20710;
+      transform: scale(1.05);
+    }
+
+    /* Comentarios */
+    .comments {
+      margin-top: 18px;
+      padding-top: 15px;
+      border-top: 2px solid #eee;
+    }
+
+    .comments h3 {
+      margin: 0 0 10px 0;
+      font-size: 18px;
+    }
+
+    .comment-input {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .comment-input input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    .comment-input button {
+      margin-top: 0;
+      padding: 10px 15px;
+      font-size: 15px;
+    }
+
+    .comment-list {
+      background: #fafafa;
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .comment {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+      font-size: 15px;
+    }
+
+    .comment:last-child {
+      border-bottom: none;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>NOTICIAS DEL DEL COLE BRODEL</header>
+  <nav>Sección única: CHISMES 🔥</nav>
+
+  <main>
+    <div class="section-title">CHISMES 🗞️</div>
+
+    <!-- NOTICIA 1 -->
+    <div class="news-card" data-id="chisme1">
+      <div class="news-image">GANSITO 🍆💧💪</div>
+
+      <div class="news-content">
+        <div class="news-title">¡Gansito fue atrapado con una captura sospechosa en la LEAS!</div>
+        <div class="news-date">Publicado el 22 de abril de 2026 • Caso real </div>
+
+        <div class="news-text">
+          Según rumores (bueno… en realidad sí pasó JAJAJA) bastante fuertes en la LEAS,
+          el famoso Gansito fue visto portando una captura bastante sospechosa...
+        </div>
+
+        <div class="more-text">
+          Algunos testigos aseguran que Gansito ya había visto el contenido, y aunque la captura parecía estar en una parte “normal”,
+          el hecho de que la tuviera guardada lo hizo ver demasiado raro. Lo más loco fue cuando lo empezaron a interrogar:
+          <br><br>
+          <b>“¿Por qué tenías esa captura?”</b>
+          <br><br>
+          Fuentes cercanas afirman que Gansito intentó defenderse diciendo:
+          <br><br>
+          <b>“Eso era para enviárselo a un amigo que me pidió la mejor parte.”</b>
+          <br><br>
+          Pero los interrogantes respondieron con brutalidad:
+          <br><br>
+          <b>“Esa no era la mejor parte… era una muy cualquiera.”</b>
+          <br><br>
+          Luego llegó la pregunta final:
+          <br><br>
+          <b>“¿Es que tu amigo no podía buscar el video?”</b>
+          <br><br>
+          Y Gansito respondió:
+          <br><br>
+          <b>“No podía porque mi amigo no tenía internet.”</b>
+          <br><br>
+          Pero lo destruyeron con lógica:
+          <br><br>
+          1. ¿Cómo tu amigo te pidió la captura si no tenía internet?<br>
+          2. ¿Cómo se la ibas a enviar si él no tenía internet?
+          <br><br>
+          Además se descubrió que el video estaba pausado en una parte ya vista.
+          <br><br>
+          Después todos supimos la verdad:
+          la tenía guardada para cuando se quedara sin Wifi o se le cayera el internet.
+          <br><br>
+          Desde ese día... nadie lo llama por su nombre.
+          <br><br>
+          <b>Ahora lo llaman: GANSITO.</b>
+        </div>
+
+        <button onclick="toggleMore(this)">Ver más</button>
+
+        <!-- COMENTARIOS -->
+        <div class="comments">
+          <h3>Comentarios</h3>
+
+          <div class="comment-input">
+            <input type="text" placeholder="Escribe tu comentario..." class="commentText">
+            <button onclick="addComment(this)">Enviar</button>
+          </div>
+
+          <div class="comment-list"></div>
+        </div>
+
+      </div>
+    </div>
+     
+    <!-- NOTICIA 2 -->
+<div class="news-card" data-id="chisme2">
+  <div class="news-image">ALIAS TOQUE TOQUE 🕵️‍♂️</div>
+
+  <div class="news-content">
+    <div class="news-title">¡ALIAS TOQUE TOQUE, EL CRIMINAL SILENCIOSO!</div>
+    <div class="news-date">Publicado el 22 de abril de 2026 • Caso real</div>
+
+    <div class="news-text">
+      Según rumores bastante fuertes en la LEAS,
+      el incógnito ladrón está robando en su propio salón... bastante sospechoso.
+    </div>
+
+    <div class="more-text">
+      Algunos testigos aseguran que alias "Toque Toque" ha robado más útiles escolares que cualquiera,
+      y aunque su alias es anónimo, hace demasiado ruido en el salón.
+      <br><br>
+      Lo más raro es que le roba a su compañero y luego lo culpa de todo, pero todavía no lo han interrogado.
+      <br><br>
+      <b>Su truco es:</b> le dice al docente que le faltan útiles escolares y pide permiso para revisar mochilas y cartucheras...
+      y de ahí saca su "mercancía".
+      <br><br>
+      <b>Tengan mucho cuidado</b> porque se dice que está vendiendo esos útiles a precios muy bajos.
+    </div>
+
+    <button onclick="toggleMore(this)">Ver más</button>
+
+    <!-- COMENTARIOS -->
+    <div class="comments">
+      <h3>Comentarios</h3>
+
+      <div class="comment-input">
+        <input type="text" placeholder="Escribe tu comentario..." class="commentText">
+        <button onclick="addComment(this)">Enviar</button>
+      </div>
+
+      <div class="comment-list"></div>
+    </div>
+
+  </div>
+</div>
+  
+  </main>
+
+
+  <script>
+    // VER MÁS / VER MENOS
+    function toggleMore(button) {
+      const moreText = button.parentElement.querySelector(".more-text");
+
+      if (moreText.style.display === "block") {
+        moreText.style.display = "none";
+        button.textContent = "Ver más";
+      } else {
+        moreText.style.display = "block";
+        button.textContent = "Ver menos";
+      }
+    }
+
+    // CARGAR COMENTARIOS GUARDADOS
+    function loadComments() {
+      const cards = document.querySelectorAll(".news-card");
+
+      cards.forEach(card => {
+        const id = card.getAttribute("data-id");
+        const commentList = card.querySelector(".comment-list");
+
+        const saved = JSON.parse(localStorage.getItem(id)) || [];
+
+        commentList.innerHTML = "";
+
+        saved.forEach(comment => {
+          const div = document.createElement("div");
+          div.className = "comment";
+          div.textContent = comment;
+          commentList.appendChild(div);
+        });
+      });
+    }
+
+    // AGREGAR COMENTARIO
+    function addComment(button) {
+      const card = button.closest(".news-card");
+      const id = card.getAttribute("data-id");
+
+      const input = card.querySelector(".commentText");
+      const commentList = card.querySelector(".comment-list");
+
+      if (input.value.trim() === "") {
+        alert("No puedes enviar un comentario vacío 😭");
+        return;
+      }
+
+      const comment = input.value;
+
+      const saved = JSON.parse(localStorage.getItem(id)) || [];
+      saved.push(comment);
+      localStorage.setItem(id, JSON.stringify(saved));
+
+      const div = document.createElement("div");
+      div.className = "comment";
+      div.textContent = comment;
+      commentList.appendChild(div);
+
+      input.value = "";
+    }
+
+    // CARGAR TODO AL INICIO
+    loadComments();
+  </script>
+
+</body>
+</html>
